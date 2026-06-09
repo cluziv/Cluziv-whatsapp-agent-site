@@ -1,0 +1,104 @@
+{
+  "site": {
+    "name": "CLUZIV",
+    "tagline": "Effortless growth, Engineered for you.",
+    "description": "WhatsApp Automation for Clinics",
+    "url": "https://cluziv.com",
+    "location": "Coimbatore, Tamil Nadu, India"
+  },
+  "contact": {
+    "whatsapp": "917904592462",
+    "phone": "+917904592462",
+    "whatsapp_message": "Hi Shrivanth, I'm interested in the free trial for my clinic"
+  },
+  "pricing": {
+    "currency": "INR",
+    "symbol": "₹",
+    "trial": {
+      "duration": "1 week",
+      "cost": 0
+    },
+    "plans": [
+      {
+        "id": "basic",
+        "name": "Basic Booking",
+        "tagline": "For clinics just getting started",
+        "price_monthly": 3999,
+        "featured": false,
+        "features": [
+          "WhatsApp appointment booking bot",
+          "Auto confirmation messages",
+          "Google Sheets booking log",
+          "Works on your existing WhatsApp number",
+          "WhatsApp support"
+        ],
+        "cta": "START FREE TRIAL"
+      },
+      {
+        "id": "full",
+        "name": "Full Automation",
+        "tagline": "For busy, high-volume clinics",
+        "price_monthly": 6999,
+        "featured": true,
+        "badge": "BEST VALUE",
+        "features": [
+          "Everything in Basic Booking",
+          "Automated appointment reminders",
+          "Reschedule & cancellation flows",
+          "Patient follow-up automation",
+          "Custom clinic name & branding",
+          "Priority support"
+        ],
+        "cta": "START FREE TRIAL"
+      },
+      {
+        "id": "custom",
+        "name": "Custom Build",
+        "tagline": "For clinics with specific needs",
+        "price_monthly": null,
+        "price_label": "Let's Talk",
+        "featured": false,
+        "features": [
+          "Everything in Full Automation",
+          "Multi-doctor / multi-branch support",
+          "Custom workflows built for your clinic",
+          "Integration with your existing systems",
+          "Dedicated setup & onboarding call",
+          "Monthly maintenance included"
+        ],
+        "cta": "CONTACT US"
+      }
+    ],
+    "setup_fee_note": "Setup fee may vary based on clinic workflow, number of doctors, and custom requirements. Discussed transparently on discovery call."
+  },
+  "niches": [
+    "Dental Clinics",
+    "Skin Clinics",
+    "Hair Clinics",
+    "Physiotherapy",
+    "Eye Clinics",
+    "General Practice"
+  ],
+  "features": [
+    {
+      "icon": "🤖",
+      "title": "24/7 Auto Booking",
+      "desc": "Patients can book appointments any time — even when your clinic is closed."
+    },
+    {
+      "icon": "🔔",
+      "title": "Appointment Reminders",
+      "desc": "Automatic WhatsApp reminders sent to patients before their visit."
+    },
+    {
+      "icon": "🔄",
+      "title": "Reschedule & Cancel",
+      "desc": "Patients can reschedule or cancel through WhatsApp. Calendar updates automatically."
+    },
+    {
+      "icon": "📊",
+      "title": "Simple Dashboard",
+      "desc": "All bookings logged in one place. See who's booked, confirmed, or cancelled."
+    }
+  ]
+}
